@@ -1,0 +1,9 @@
+# Lives in: each served org's .github repo at .github/octo-sts/trusted-token-issuers.yaml
+# Must be .github, not .github-private
+#
+# Start in audit mode, read the logs, then delete the mode line to enforce.
+# Protect it: CODEOWNERS, branch protection, required policy check.
+# yaml-language-server: $schema=https://raw.githubusercontent.com/octo-sts/app/refs/heads/main/pkg/octosts/octosts.OrgTrustedIssuers.json
+mode: audit
+issuers:
+  - https://token.actions.githubusercontent.com
