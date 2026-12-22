@@ -1,0 +1,12 @@
+# This repository is public, so repositories are given by ID, not by name.
+# yaml-language-server: $schema=https://raw.githubusercontent.com/octo-sts/app/refs/heads/main/pkg/octosts/octosts.OrgTrustPolicy.json
+issuer: https://token.actions.githubusercontent.com
+subject_pattern: repo:synadia-io@132956691/[^/@:]+@1448822730:ref:refs/heads/main
+claim_pattern:
+  repository_id: "1448822730"
+  job_workflow_ref: synadia-io/[^/@:]+/\.github/workflows/(sync|release)\.yml@refs/heads/main
+app: synadia-reader
+repository_ids:
+  - 972634774
+permissions:
+  contents: read
